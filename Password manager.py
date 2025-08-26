@@ -1,0 +1,5 @@
+print("Available options:")
+print("1. Generate a new password")
+print("2. Store a password")
+print("3. View stored passwords")
+user_input = input("\nSelect an option (1-3): ")
